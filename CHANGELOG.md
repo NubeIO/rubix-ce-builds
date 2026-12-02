@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [v1.4.0-rc.9](https://github.com/NubeIO/rubix-ce/tree/v1.4.0-rc.9) (2026-12-02)
+
+- Add Write schedule action to scoped tokens (#2153)
+- Add an audit log page for supervisors and hosts (#2154)
+- Prerequisites:
+  - rubix-os >= v1.4.0-rc.8
+
 ## [v1.4.0-rc.8](https://github.com/NubeIO/rubix-ce/tree/v1.4.0-rc.8) (2026-11-26)
 
 - Fix points pallet bulk add ignoring per-point Write switch (#2144)
