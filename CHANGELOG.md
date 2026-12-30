@@ -24,6 +24,7 @@
 - Add an audit log page for supervisors and hosts (#2154)
 - Fix: reload host pages when switching to the same menu of another host (#2157)
 - Fix: keep table selections when searching (#2158)
+- Fix: supervisor install failing at backup when the SQLite journal disappears (#2160)
 - Prerequisites:
   - rubix-os >= v1.4.0
 
