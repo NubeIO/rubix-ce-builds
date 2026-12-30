@@ -1,5 +1,32 @@
 # CHANGELOG
 
+## [v1.4.0](https://github.com/NubeIO/rubix-ce/tree/v1.4.0) (2026-12-30)
+
+- Fix: slow sidebar and navigation with large supervisors (#2121)
+- Add host meta tags (#2123)
+- Add bulk tags/meta tags for hosts and save both with one button (#2125)
+- Fix: disable macOS autocorrect and autocapitalize in inputs (#2126)
+- macOS Silicon release: set app version, ship as an app bundle, fix app shown as damaged (#2128, #2130, #2132)
+- Write app logs to ~/rubix/logs with rotation (#2129)
+- Fix: create OpenVPN client.conf if it doesn't exist (#2134)
+- Hosts status: refresh checks status live, with a spinner (#2135)
+- Bulk installs: no leftover module versions, rolling concurrency, faster ping (#2137)
+- Sidebar search, and a faster first load (#2138)
+- Configure OpenVPN in LAN through Rubix OS, with OpenVPN only tokens (#2140)
+- Fix points pallet bulk add ignoring per-point Write switch (#2144)
+- Point history: fit chart axis to data, one-click range picker (#2145)
+- Sort, filter and bulk download/delete device backups (#2146)
+- Add Install Rubix OS step to host wizard (#2147)
+- Support binary BACnet mapping and link type choice in Link Builder (#2148)
+- Create and manage scoped API tokens, with Write schedule action (#2149, #2153)
+- Sidebar icons for locations, groups, hosts, networks and sections (#2150)
+- Consistent search inputs: icon, clear, clear placeholders (#2151)
+- Add an audit log page for supervisors and hosts (#2154)
+- Fix: reload host pages when switching to the same menu of another host (#2157)
+- Fix: keep table selections when searching (#2158)
+- Prerequisites:
+  - rubix-os >= v1.4.0
+
 ## [v1.4.0-rc.9](https://github.com/NubeIO/rubix-ce/tree/v1.4.0-rc.9) (2026-12-02)
 
 - Add Write schedule action to scoped tokens (#2153)
